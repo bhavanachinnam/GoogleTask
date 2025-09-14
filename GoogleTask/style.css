@@ -1,0 +1,86 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    border: 1px solid red;
+    margin-top: 300px;
+    margin-left: 400px;
+}
+.child{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    animation: google 3.2s infinite;
+    transition: all 1.2s ease;
+}
+.child1{
+    background-color: rgb(38, 171, 216)
+}
+.child2{
+    background-color: rgb(208, 38, 38);
+    animation-delay: 0.3s;
+}
+.child3{
+    background-color: rgb(237, 237, 45);
+    animation-delay: 0.6s;
+}
+.child4{
+    background-color: rgb(46, 210, 210);
+    animation-delay: 0.9s;
+}
+@keyframes google {
+    0%{
+        transform: scaleY(0);
+    }
+    50%{
+        transform: scaleY(-30px);
+    }
+    57%{
+        transform: scaleY(3);
+    }
+    60%{
+        transform: scaleY(4);
+    }
+    63%{
+        border-radius: 0%;
+        transform: scaleY(3);
+    }
+    67%{
+        transform: scaleY(4);
+    }
+    70%{
+        transform: scaleY(3);
+    }
+    73%{
+        transform: scaleY(4);
+    }
+    77%{
+        border-radius: 0%;
+        transform: scaleY(3);
+    }
+     80%{
+        transform: scaleY(4);
+    }
+     83%{
+        transform: scaleY(3);
+    }
+     87%{
+        transform: scaleY(4);
+    }
+    90%{
+        border-radius: 0%;
+        transform: scaleY(3);
+    }
+     93%{
+        transform: scaleY(3);
+    }
+     97%{
+        transform: scaleY(4);
+    }
+     100%{
+        transform: scaleY(3);
+    }
+    
+}
